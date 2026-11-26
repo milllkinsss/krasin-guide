@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+assets/images/originals/
+.openai/
+.env*
+*.zip
+.DS_Store
