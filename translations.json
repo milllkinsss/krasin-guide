@@ -1,0 +1,586 @@
+{
+  "brand": [
+    "Ледокол «Красин»",
+    "Krasin icebreaker"
+  ],
+  "museum": [
+    "Музей Мирового океана",
+    "Museum of the World Ocean"
+  ],
+  "map": [
+    "Карта",
+    "Map"
+  ],
+  "stories": [
+    "Истории",
+    "Stories"
+  ],
+  "visit": [
+    "Мой осмотр",
+    "My visit"
+  ],
+  "help": [
+    "Помощь",
+    "Help"
+  ],
+  "settings": [
+    "Настройки",
+    "Settings"
+  ],
+  "nav": [
+    "Разделы проводника",
+    "Guide sections"
+  ],
+  "skip": [
+    "К содержанию",
+    "Skip to content"
+  ],
+  "back": [
+    "Назад",
+    "Back"
+  ],
+  "backMap": [
+    "На карту",
+    "Back to map"
+  ],
+  "backStories": [
+    "К историям",
+    "Back to stories"
+  ],
+  "backRoom": [
+    "К помещению",
+    "Back to room"
+  ],
+  "retry": [
+    "Повторить",
+    "Try again"
+  ],
+  "homeTitle": [
+    "Осмотрите «Красин»",
+    "Explore Krasin"
+  ],
+  "homeSubtitle": [
+    "Выберите помещение на схеме",
+    "Choose a room on the diagram"
+  ],
+  "homeGuide": [
+    "Цифровой проводник",
+    "Digital guide"
+  ],
+  "where": [
+    "Где я?",
+    "Where am I?"
+  ],
+  "whereSelected": [
+    "Вы выбрали: {roomTitle}",
+    "You selected: {roomTitle}"
+  ],
+  "placeTitle": [
+    "Где вы сейчас?",
+    "Where are you now?"
+  ],
+  "placeText": [
+    "Выберите помещение вручную. Гид не определяет ваше местоположение",
+    "Choose a room manually. The guide does not detect your location."
+  ],
+  "unset": [
+    "Не указывать",
+    "Do not set a location"
+  ],
+  "save": [
+    "Сохранить",
+    "Save"
+  ],
+  "cancel": [
+    "Отмена",
+    "Cancel"
+  ],
+  "close": [
+    "Закрыть",
+    "Close"
+  ],
+  "progress": [
+    "Осмотрено {n} из 8",
+    "Visited {n} of 8"
+  ],
+  "rooms": [
+    "Помещения",
+    "Rooms"
+  ],
+  "switchView": [
+    "Вид карты",
+    "Map view"
+  ],
+  "overview": [
+    "Схема",
+    "Overview"
+  ],
+  "list": [
+    "Список",
+    "List"
+  ],
+  "exhibitions": [
+    "Экспозиции",
+    "Exhibitions"
+  ],
+  "life": [
+    "Жизнь на борту",
+    "Life on board"
+  ],
+  "navigation": [
+    "Управление и связь",
+    "Navigation and communication"
+  ],
+  "caption": [
+    "Схема помещений, не план проходов. Следуйте указателям музея.",
+    "Room overview, not a floor plan. Follow the museum signs."
+  ],
+  "engine": [
+    "Машинное отделение",
+    "Engine room"
+  ],
+  "guidedOnly": [
+    "Только с экскурсией",
+    "Guided tour only"
+  ],
+  "engineBadge": [
+    "Только на экскурсии «Сердце корабля»",
+    "Guided tour only: “Heart of the Ship”"
+  ],
+  "engineText": [
+    "Здесь находятся машины и оборудование, обеспечивавшие работу ледокола. Эта зона не входит в самостоятельный маршрут проводника. Посещение проходит в сопровождении сотрудников музея. Узнать о возможности экскурсии можно у администратора.",
+    "This space contains machinery and equipment that powered the icebreaker. It is not part of this guide’s self-guided visit. Entry is with museum staff. Ask the administrator about tour availability."
+  ],
+  "offline": [
+    "Без интернета",
+    "Offline access"
+  ],
+  "saveGuide": [
+    "Сохранить гид без интернета",
+    "Save guide for offline use"
+  ],
+  "openGuide": [
+    "Состояние сохранённого гида",
+    "Saved guide status"
+  ],
+  "updateGuide": [
+    "Обновить гид",
+    "Update guide"
+  ],
+  "unsaved": [
+    "Гид пока не сохранён",
+    "Guide not yet saved"
+  ],
+  "saving": [
+    "Сохраняем гид…",
+    "Saving guide…"
+  ],
+  "saved": [
+    "Гид сохранён",
+    "Guide saved"
+  ],
+  "partial": [
+    "Гид сохранён не полностью",
+    "Guide only partly saved"
+  ],
+  "error": [
+    "Ошибка сохранения",
+    "Could not save"
+  ],
+  "updated": [
+    "Доступна новая версия гида",
+    "A new guide version is available"
+  ],
+  "m04Start": [
+    "Сохраните гид, чтобы читать его без интернета.",
+    "Save the guide to read it offline."
+  ],
+  "m04Saving": [
+    "Сохраняем гид… Не закрывайте страницу до завершения.",
+    "Saving guide… Keep this page open until it finishes."
+  ],
+  "m04Saved": [
+    "Гид сохранён. Карта, карточки и истории доступны без интернета.",
+    "Guide saved. The map, room cards and stories are available offline."
+  ],
+  "m04Partial": [
+    "Гид сохранён не полностью. Подключитесь к интернету и повторите.",
+    "The guide is only partly saved. Connect and try again."
+  ],
+  "m04Error": [
+    "Не удалось сохранить гид на этом устройстве.",
+    "This device could not save the guide."
+  ],
+  "m04Old": [
+    "Ранее сохранённый комплект доступен.",
+    "The previously saved guide is available."
+  ],
+  "m04Updated": [
+    "Доступна новая версия гида. Обновить при подключении.",
+    "A new guide version is available. Update when connected."
+  ],
+  "m04Reload": [
+    "Новая версия сохранена. Откройте обновлённый гид.",
+    "The new version is saved. Open the updated guide."
+  ],
+  "reload": [
+    "Открыть обновлённый гид",
+    "Open the updated guide"
+  ],
+  "onlineNeeded": [
+    "Подключитесь к интернету, чтобы сохранить гид.",
+    "Connect to the internet to save the guide."
+  ],
+  "offlineReady": [
+    "Вы без сети. Сохранённый гид доступен.",
+    "You are offline. Your saved guide is available."
+  ],
+  "offlineMissing": [
+    "Вы без сети. Для сохранения гида потребуется интернет.",
+    "You are offline. Connect to save the guide."
+  ],
+  "packageCount": [
+    "Загружено ресурсов: {n} из {total}.",
+    "Resources loaded: {n} of {total}."
+  ],
+  "number": [
+    "Точка {n} из 8",
+    "Stop {n} of 8"
+  ],
+  "observe": [
+    "Найдите глазами",
+    "Look for this detail"
+  ],
+  "rule": [
+    "Правило осмотра",
+    "Visiting rule"
+  ],
+  "more": [
+    "Подробнее",
+    "Read more"
+  ],
+  "collapse": [
+    "Свернуть",
+    "Show less"
+  ],
+  "hideAnswer": [
+    "Скрыть ответ",
+    "Hide answer"
+  ],
+  "current": [
+    "Я сейчас здесь",
+    "I am here now"
+  ],
+  "here": [
+    "Я здесь",
+    "I am here"
+  ],
+  "currentActive": [
+    "Вы выбрали это помещение",
+    "This is your selected room"
+  ],
+  "mark": [
+    "Отметить как осмотренное",
+    "Mark as visited"
+  ],
+  "markBoth": [
+    "Отметить обе рубки как осмотренные",
+    "Mark both rooms as visited"
+  ],
+  "marked": [
+    "Осмотрено · Убрать отметку",
+    "Visited · Undo"
+  ],
+  "visited": [
+    "Осмотрено",
+    "Visited"
+  ],
+  "unvisited": [
+    "Не осмотрено",
+    "Not visited"
+  ],
+  "markGroup": [
+    "Эта отметка относится к группе мемориальных кают",
+    "This mark covers the memorial cabins as one guide stop."
+  ],
+  "markedMessage": [
+    "Отмечено. Осмотрено {n} из 8.",
+    "Marked. Visited {n} of 8."
+  ],
+  "unmarkedMessage": [
+    "Отметка снята. Осмотрено {n} из 8.",
+    "Mark removed. Visited {n} of 8."
+  ],
+  "markTemporary": [
+    "Отметка действует до закрытия страницы.",
+    "This mark lasts until you close the page."
+  ],
+  "nextRoom": [
+    "Следующая карточка: {title}",
+    "Next card: {title}"
+  ],
+  "openVisit": [
+    "Посмотреть мой осмотр",
+    "View my visit"
+  ],
+  "order": [
+    "Порядок можно менять",
+    "You can change the order"
+  ],
+  "roomStories": [
+    "Истории, связанные с этим местом",
+    "Stories connected with this place"
+  ],
+  "roomTabs": [
+    "Выберите рубку",
+    "Choose a room"
+  ],
+  "glossary": [
+    "Морские термины",
+    "Maritime terms"
+  ],
+  "storiesTitle": [
+    "Истории экипажа",
+    "Crew stories"
+  ],
+  "storiesIntro": [
+    "Четыре эпизода из материалов музея.",
+    "Four episodes from the museum’s materials."
+  ],
+  "storiesEmpty": [
+    "Истории не загрузились.",
+    "Stories could not load."
+  ],
+  "readStory": [
+    "Читать историю",
+    "Read story"
+  ],
+  "storyRooms": [
+    "Посмотреть на судне",
+    "Explore on board"
+  ],
+  "source": [
+    "Источник",
+    "Source"
+  ],
+  "nextStory": [
+    "Следующая история",
+    "Next story"
+  ],
+  "allStories": [
+    "Все истории",
+    "All stories"
+  ],
+  "all": [
+    "Все",
+    "All"
+  ],
+  "notYet": [
+    "Ещё не осмотрено",
+    "Not yet visited"
+  ],
+  "filter": [
+    "Фильтр помещений",
+    "Filter rooms"
+  ],
+  "visitIntro": [
+    "Отмечайте сами. Порядок свободный.",
+    "Mark rooms yourself. Explore in any order."
+  ],
+  "visitEmpty": [
+    "Начните с любого помещения. После осмотра отметьте его в карточке.",
+    "Start with any room. After exploring it, mark it on its card."
+  ],
+  "chooseRoom": [
+    "Выбрать помещение",
+    "Choose a room"
+  ],
+  "visitComplete": [
+    "Все 8 точек гида отмечены. Можно открыть любую карточку снова.",
+    "All 8 guide stops are marked. You can reopen any room card."
+  ],
+  "showAll": [
+    "Показать все",
+    "Show all"
+  ],
+  "summaryAction": [
+    "Подвести итог",
+    "View visit summary"
+  ],
+  "localMarks": [
+    "Отметки сохраняются в браузере на этом устройстве.",
+    "Your marks are saved in this browser on this device."
+  ],
+  "summary": [
+    "Итог осмотра",
+    "Visit summary"
+  ],
+  "summaryZero": [
+    "Вы пока не отметили помещения. Можно начать с любой карточки.",
+    "No rooms are marked yet. Start with any room card."
+  ],
+  "summarySome": [
+    "Вы отметили {n} из 8 точек гида.",
+    "You marked {n} of 8 guide stops."
+  ],
+  "summaryAll": [
+    "Все 8 точек гида отмечены. Карточки можно открыть снова.",
+    "All 8 guide stops are marked. You can reopen the room cards."
+  ],
+  "summaryMarked": [
+    "Уже отмечено",
+    "Marked"
+  ],
+  "summaryRemaining": [
+    "Ещё можно посмотреть",
+    "You can still explore"
+  ],
+  "summaryNote": [
+    "Можно закончить в любой момент. Отметки останутся на этом устройстве.",
+    "You can finish at any time. Your marks stay on this device."
+  ],
+  "continue": [
+    "Продолжить осмотр",
+    "Continue exploring"
+  ],
+  "language": [
+    "Язык",
+    "Language"
+  ],
+  "textSize": [
+    "Размер текста",
+    "Text size"
+  ],
+  "standard": [
+    "Обычный",
+    "Standard"
+  ],
+  "large": [
+    "Крупный",
+    "Large"
+  ],
+  "visitMarks": [
+    "Отметки",
+    "Visit marks"
+  ],
+  "clearTitle": [
+    "Очистить отметки осмотра?",
+    "Clear visit marks?"
+  ],
+  "clearAction": [
+    "Очистить отметки осмотра",
+    "Clear visit marks"
+  ],
+  "clearBody": [
+    "Все восемь карточек снова станут неотмеченными. Язык, размер текста, выбранное место и сохранённый гид останутся.",
+    "All eight room cards will become unmarked. Your language, text size, selected location and saved guide will stay the same."
+  ],
+  "keepMarks": [
+    "Оставить отметки",
+    "Keep marks"
+  ],
+  "clear": [
+    "Очистить",
+    "Clear marks"
+  ],
+  "cleared": [
+    "Отметки очищены",
+    "Visit marks cleared"
+  ],
+  "photo": [
+    "Фотография",
+    "Photograph"
+  ],
+  "zoomIn": [
+    "Увеличить",
+    "Zoom in"
+  ],
+  "zoomOut": [
+    "Уменьшить",
+    "Zoom out"
+  ],
+  "photoError": [
+    "Фото не загрузилось. Текст карточки доступен.",
+    "The photo could not load. You can still read the room card."
+  ],
+  "noPage": [
+    "Такой страницы нет. Выберите помещение на карте.",
+    "This page could not be found. Choose a room on the map."
+  ],
+  "cardMissing": [
+    "Карточка ещё не сохранена. Откройте её при подключении.",
+    "This card is not saved yet. Open it when connected."
+  ],
+  "loadError": [
+    "Не удалось загрузить материалы гида.",
+    "The guide’s materials could not be loaded."
+  ],
+  "listen": [
+    "Прослушать текст",
+    "Listen to the text"
+  ],
+  "audioLoading": [
+    "Подготовка аудио…",
+    "Preparing audio…"
+  ],
+  "audioPlaying": [
+    "Воспроизведение",
+    "Playing"
+  ],
+  "audioPaused": [
+    "На паузе",
+    "Paused"
+  ],
+  "pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "resume": [
+    "Продолжить",
+    "Resume"
+  ],
+  "stop": [
+    "Остановить",
+    "Stop"
+  ],
+  "audioStopped": [
+    "Воспроизведение остановлено.",
+    "Playback stopped."
+  ],
+  "audioDone": [
+    "Прослушивание завершено.",
+    "Playback finished."
+  ],
+  "audioError": [
+    "Не удалось воспроизвести текст. Попробуйте ещё раз.",
+    "The text could not be played. Try again."
+  ],
+  "audioUnavailable": [
+    "Озвучивание недоступно на этом устройстве.",
+    "Audio is unavailable on this device."
+  ],
+  "audioNoVoice": [
+    "Для этого языка не найден локальный голос. Проверьте системные настройки речи.",
+    "No local voice was found for this language. Check your device’s speech settings."
+  ],
+  "about": [
+    "О проводнике",
+    "About this guide"
+  ],
+  "selectList": [
+    "Выберите помещение из списка",
+    "Choose a room from the list"
+  ],
+  "chartTitle": [
+    "Ледокол «Красин»",
+    "Krasin icebreaker"
+  ],
+  "schematic": [
+    "Условная схема",
+    "Schematic view"
+  ],
+  "profile": [
+    "«Красин», вид сбоку",
+    "Krasin in profile"
+  ]
+}

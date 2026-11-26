@@ -1,0 +1,162 @@
+[
+  {
+    "id": "h01",
+    "published": true,
+    "roomIds": [
+      "r02",
+      "r05"
+    ],
+    "title": {
+      "ru": "Первый капитан «Святогора»",
+      "en": "Svyatogor’s first captain"
+    },
+    "year": {
+      "ru": "1917",
+      "en": "1917"
+    },
+    "person": {
+      "ru": "Константин Неупокоев",
+      "en": "Konstantin Neupokoyev"
+    },
+    "teaser": {
+      "ru": "Почему история нового ледокола начинается ещё до первого большого рейса.",
+      "en": "The new icebreaker’s story began before its first major voyage."
+    },
+    "paragraphs": {
+      "ru": [
+        "Первым капитаном ледокола «Святогор», будущего «Красина», стал Константин Константинович Неупокоев. В 1917 году он участвовал в ходовых испытаниях нового судна.",
+        "Во время испытаний Неупокоев отмечал неполадки. Их устранили, и дальнейшие испытания ледокол прошёл без замечаний. В истории судна это был необходимый этап перед началом службы.",
+        "Неупокоев занимался и гидрографическими исследованиями: работал в районах устьев Оби и Енисея, участвовал в Карской экспедиции 1920 года."
+      ],
+      "en": [
+        "Konstantin Konstantinovich Neupokoyev became the first captain of Svyatogor, the icebreaker later renamed Krasin. In 1917, he took part in the new vessel’s sea trials.",
+        "During the trials, Neupokoyev identified faults. They were corrected, and the icebreaker completed its subsequent trials without further remarks. This was an essential stage before the vessel entered service.",
+        "Neupokoyev also carried out hydrographic research near the mouths of the Ob and Yenisei rivers and took part in the Kara expedition of 1920."
+      ]
+    },
+    "source": {
+      "ru": "И10, слайд 2 «Константин Константинович Неупокоев»",
+      "en": "Museum presentation “Captains of Krasin”, slide 2: Konstantin Konstantinovich Neupokoyev."
+    }
+  },
+  {
+    "id": "h02",
+    "published": true,
+    "roomIds": [
+      "r02",
+      "r05"
+    ],
+    "title": {
+      "ru": "Помощь «Монте-Сервантесу»",
+      "en": "Helping Monte Cervantes"
+    },
+    "year": {
+      "ru": "1928",
+      "en": "1928"
+    },
+    "person": {
+      "ru": "Павел Пономарёв и экипаж",
+      "en": "Pavel Ponomaryov and the crew"
+    },
+    "teaser": {
+      "ru": "После спасения людей во льдах экипажу пришлось устранять течь на другом судне.",
+      "en": "After rescuing people in the ice, the crew helped a damaged passenger vessel."
+    },
+    "paragraphs": {
+      "ru": [
+        "В 1928 году «Красин» участвовал в спасении людей после катастрофы дирижабля «Италия». Но на этом помощь терпящим бедствие не закончилась. Ледокол получил тревожное сообщение от пассажирского судна «Монте-Сервантес», которое получило пробоину во льдах.",
+        "Старший помощник капитана Павел Акимович Пономарёв руководил судовой командой во время работ по устранению течи и откачке воды. В музейном тексте экскурсии описаны металлические заплатки, для которых использовали в том числе листы настила из машинного отделения «Красина».",
+        "Водолазы ледокола установили заплатки на повреждённое судно. Эта операция связала работу командного состава, судовой команды и водолазов."
+      ],
+      "en": [
+        "In 1928, Krasin helped rescue people after the airship Italia disaster. Its work assisting others did not end there. The icebreaker received a distress message from the passenger vessel Monte Cervantes, whose hull had been damaged by ice.",
+        "Chief officer Pavel Akimovich Ponomaryov led the ship’s team during work to stop the leak and pump out water. The museum tour describes metal patches made using, among other materials, floor plates from Krasin’s engine room.",
+        "Divers from the icebreaker fitted the patches to the damaged vessel. The operation brought together the officers, ship’s team and divers."
+      ]
+    },
+    "source": {
+      "ru": "И10, слайд 6 «Павел Акимович Пономарёв»; И08, раздел «Ледокол „Красин“ на пути к мировой славе»",
+      "en": "Museum presentation “Captains of Krasin”, slide 6: Pavel Akimovich Ponomaryov; Russian museum tour text, section on Krasin’s rescue voyages."
+    }
+  },
+  {
+    "id": "h03",
+    "published": true,
+    "roomIds": [
+      "r05",
+      "r08"
+    ],
+    "title": {
+      "ru": "Семья капитана в рейсе",
+      "en": "A captain’s family at sea"
+    },
+    "year": {
+      "ru": "Военные годы",
+      "en": "Wartime"
+    },
+    "person": {
+      "ru": "Михаил Марков и его семья",
+      "en": "Mikhail Markov and his family"
+    },
+    "teaser": {
+      "ru": "Капитан, судовой врач и ученик радиста — три роли одной семьи.",
+      "en": "Captain, ship’s doctor and trainee radio operator: one family, three roles."
+    },
+    "paragraphs": {
+      "ru": [
+        "В годы войны «Красиным» командовал Михаил Гаврилович Марков. В музейном аудиогиде рассказывается, что вместе с ним на борту находилась его семья.",
+        "Нина Сафроновна Маркова, жена капитана, служила судовым врачом. Их сын Володя числился учеником радиста. Во время сражений он помогал экипажу, подавая боеприпасы к орудиям.",
+        "Эти сведения показывают три разные роли на одном судне: управление, медицинскую помощь и обучение радиосвязи."
+      ],
+      "en": [
+        "During the war, Mikhail Gavrilovich Markov commanded Krasin. The museum’s audio guide explains that his family was aboard with him.",
+        "His wife, Nina Safronovna Markova, served as the ship’s doctor. Their son Volodya was listed as a trainee radio operator. During combat, he helped the crew by carrying ammunition to the guns.",
+        "The account brings together three roles aboard one vessel: command, medical care and training in radio communication."
+      ]
+    },
+    "source": {
+      "ru": "И11, «Текст аудиогида Красин», раздел 3 «Правый борт», абзац о Михаиле Гавриловиче Маркове",
+      "en": "Museum audio-guide script, section 3 “Starboard side”, account of Mikhail Markov and his family."
+    }
+  },
+  {
+    "id": "h04",
+    "published": true,
+    "roomIds": [
+      "r02",
+      "r08"
+    ],
+    "title": {
+      "ru": "Сначала помочь другим",
+      "en": "Help the others first"
+    },
+    "year": {
+      "ru": "1928",
+      "en": "1928"
+    },
+    "person": {
+      "ru": "Борис Чухновский и лётчики",
+      "en": "Boris Chukhnovsky and his aircrew"
+    },
+    "teaser": {
+      "ru": "Лётчики помогли найти людей во льдах, а затем сами оказались в ожидании спасения.",
+      "en": "The aircrew found people in the ice, then needed rescue themselves."
+    },
+    "paragraphs": {
+      "ru": [
+        "Во время спасательной экспедиции 1928 года на борту «Красина» находился самолёт ЮГ-1 под управлением Бориса Григорьевича Чухновского. Лётчики искали людей с воздуха.",
+        "Они заметили двух выживших участников группы Мальмгрена, сбросили им провизию и передали координаты ледоколу. На обратном пути самолёт сам потерпел аварию. Лётчики несколько дней ожидали помощи среди льдов.",
+        "По музейному аудиогиду, они настаивали, чтобы «Красин» сначала помог уцелевшим участникам экспедиции дирижабля «Италия» и только потом вернулся за ними."
+      ],
+      "en": [
+        "During the rescue expedition of 1928, Krasin carried a Yug-1 aircraft flown by Boris Grigoryevich Chukhnovsky. The aircrew searched for people from above.",
+        "They spotted two surviving members of Malmgren’s group, dropped provisions and sent their coordinates to the icebreaker. On the return flight, their own aircraft crashed. The aircrew spent several days waiting for help in the ice.",
+        "According to the museum’s audio guide, they insisted that Krasin should first help the surviving members of the Italia expedition and return for them afterwards."
+      ]
+    },
+    "source": {
+      "ru": "И11, раздел 3 «Правый борт», абзац о самолёте ЮГ-1 и Чухновском; И08, раздел о спасении экспедиции «Италии»",
+      "en": "Museum audio-guide script, section 3 “Starboard side”, account of the Yug-1 aircraft and Boris Chukhnovsky; Russian museum tour text, Italia rescue account."
+    }
+  }
+]
