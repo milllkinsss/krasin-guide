@@ -1,0 +1,38 @@
+const paths = {
+  map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/>',
+  'book-open': '<path d="M12 7C9 4 5 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2v14"/>',
+  'list-checks': '<path d="m3 6 2 2 4-4m-6 12 2 2 4-4m4-8h8m-8 10h8"/>',
+  'circle-help': '<circle cx="12" cy="12" r="9"/><path d="M9.3 9.3a2.8 2.8 0 0 1 5.4 1c0 1.8-2.7 2-2.7 3.7m0 3h.01"/>',
+  settings: '<path d="M10 3h4l.6 2.4 2 .9 2.3-1.1 2.8 2.8-1.1 2.2.9 2 2.5.7v3.9l-2.5.6-.9 2 1.1 2.3-2.8 2.8-2.3-1.1-2 .9-.6 2.4h-4l-.6-2.4-2-.9-2.3 1.1-2.8-2.8 1.1-2.3-.9-2L0 16.8v-3.9l2.5-.7.9-2-1.1-2.2 2.8-2.8 2.3 1.1 2-.9z" transform="translate(2 .3) scale(.83)"/><circle cx="12" cy="12.5" r="2.9"/>',
+  'map-pin': '<path d="M20 10c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>',
+  'circle-check': '<circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.7 5.5-5.5"/>',
+  'check': '<path d="m5 12 4 4L19 6"/>',
+  eye: '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.7"/>',
+  hand: '<path d="M7 13V7a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 1 1 3 0v6-4a1.5 1.5 0 1 1 3 0v4-2a1.5 1.5 0 1 1 3 0v5c0 4-3 7-7 7-3 0-4.5-1.6-6.2-3.5l-2.2-2.7a1.6 1.6 0 0 1 2.3-2.2l1 .9m-4 7L21 3"/>',
+  'lock-keyhole': '<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/>',
+  download: '<path d="M12 3v12m-4-4 4 4 4-4M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>',
+  x: '<path d="m6 6 12 12M18 6 6 18"/>',
+  'chevron-down': '<path d="m6 9 6 6 6-6"/>',
+  'chevron-right': '<path d="m9 6 6 6-6 6"/>',
+  'arrow-left': '<path d="m12 5-7 7 7 7M5 12h14"/>',
+  'door-open': '<path d="M3 21h18M6 21V5l9-3v19m0-17h3v17m-6-8h.01"/>',
+  'bed-single': '<path d="M4 19V5m0 11h16v3M4 12h5v-2H4m5 2h7a4 4 0 0 1 4 4"/>',
+  utensils: '<path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v18m12 0V3c-4 2-5 5-5 9h5"/>',
+  'notebook-pen': '<path d="M13 4H5v16h14v-7M3 8h4m-4 4h4m-4 4h4m4 0 1-4 7-7a2 2 0 0 1 3 3l-7 7z"/>',
+  clipboard: '<rect x="6" y="5" width="12" height="16" rx="2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6m-6 4h6"/>',
+  compass: '<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/>',
+  radio: '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8 19 3m-2 9h1m-1 4h1"/><circle cx="9" cy="14" r="2.5"/>',
+  'volume-2': '<path d="M11 5 6 9H3v6h3l5 4zM15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>',
+  pause: '<path d="M9 5v14m6-14v14" stroke-width="3"/>',
+  play: '<path d="m8 5 11 7-11 7z"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="1"/>',
+  'zoom-in': '<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5m-7-10H7m3-3v6"/>',
+  'zoom-out': '<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5m-7-10H7"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>',
+  waves: '<path d="M2 7c2.3 0 2.7-2 5-2s2.7 2 5 2 2.7-2 5-2 2.7 2 5 2M2 12c2.3 0 2.7-2 5-2s2.7 2 5 2 2.7-2 5-2 2.7 2 5 2M2 17c2.3 0 2.7-2 5-2s2.7 2 5 2 2.7-2 5-2 2.7 2 5 2"/>',
+  mechanism: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4V2m0 20v-2m8-8h2M2 12h2"/>',
+};
+
+export function icon(name, className = '') {
+  return `<svg class="icon ${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] ?? ''}</svg>`;
+}

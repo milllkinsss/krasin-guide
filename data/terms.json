@@ -1,0 +1,178 @@
+[
+  {
+    "id": "cabin",
+    "title": {
+      "ru": "Каюта",
+      "en": "Cabin"
+    },
+    "definition": {
+      "ru": "Жилое или служебное помещение на судне",
+      "en": "A living or working room aboard a vessel"
+    }
+  },
+  {
+    "id": "wardroom",
+    "title": {
+      "ru": "Кают-компания",
+      "en": "Wardroom"
+    },
+    "definition": {
+      "ru": "Общее помещение командного состава для еды и отдыха",
+      "en": "A shared room where officers eat and spend time off duty"
+    }
+  },
+  {
+    "id": "deck",
+    "title": {
+      "ru": "Палуба",
+      "en": "Deck"
+    },
+    "definition": {
+      "ru": "Горизонтальный уровень судна и его настил",
+      "en": "A horizontal level of a vessel and its flooring"
+    }
+  },
+  {
+    "id": "superstructure",
+    "title": {
+      "ru": "Надстройка",
+      "en": "Superstructure"
+    },
+    "definition": {
+      "ru": "Часть судна над основной палубой, в которой могут находиться помещения",
+      "en": "A structure above the main deck that can contain rooms"
+    }
+  },
+  {
+    "id": "stairs",
+    "title": {
+      "ru": "Трап",
+      "en": "Stairs or ladder"
+    },
+    "definition": {
+      "ru": "Судовая лестница для перехода между уровнями",
+      "en": "Stairs or a ladder used to move between levels aboard a vessel"
+    }
+  },
+  {
+    "id": "coaming",
+    "title": {
+      "ru": "Комингс",
+      "en": "Coaming"
+    },
+    "definition": {
+      "ru": "Приподнятый край проёма; в дверном проёме выглядит как высокий порог",
+      "en": "A raised edge around an opening; at a doorway it forms a high threshold"
+    }
+  },
+  {
+    "id": "watch",
+    "title": {
+      "ru": "Вахта",
+      "en": "Watch"
+    },
+    "definition": {
+      "ru": "Период дежурства на судне",
+      "en": "A period of duty aboard a vessel"
+    }
+  },
+  {
+    "id": "bridge",
+    "title": {
+      "ru": "Мостик",
+      "en": "Bridge"
+    },
+    "definition": {
+      "ru": "Место, откуда руководят движением судна и наблюдают за обстановкой",
+      "en": "The place from which the vessel’s movement is directed and conditions are observed"
+    }
+  },
+  {
+    "id": "course",
+    "title": {
+      "ru": "Курс",
+      "en": "Course"
+    },
+    "definition": {
+      "ru": "Направление, в котором судно движется или должно двигаться",
+      "en": "The direction in which a vessel travels or is intended to travel"
+    }
+  },
+  {
+    "id": "knot",
+    "title": {
+      "ru": "Узел",
+      "en": "Knot"
+    },
+    "definition": {
+      "ru": "Единица скорости: одна морская миля в час, или 1,852 км/ч",
+      "en": "A unit of speed: one nautical mile per hour, or 1.852 km/h"
+    }
+  },
+  {
+    "id": "sextant",
+    "title": {
+      "ru": "Секстант",
+      "en": "Sextant"
+    },
+    "definition": {
+      "ru": "Прибор для измерения угла между объектами, например светилом и горизонтом",
+      "en": "An instrument for measuring an angle, for example between a celestial body and the horizon"
+    }
+  },
+  {
+    "id": "echo-sounder",
+    "title": {
+      "ru": "Эхолот",
+      "en": "Echo sounder"
+    },
+    "definition": {
+      "ru": "Прибор, измеряющий глубину по времени возвращения звукового сигнала от дна",
+      "en": "An instrument that measures depth using the return time of a sound signal reflected from the seabed"
+    }
+  },
+  {
+    "id": "telegraph",
+    "title": {
+      "ru": "Машинный телеграф",
+      "en": "Engine order telegraph"
+    },
+    "definition": {
+      "ru": "Устройство для передачи команд из рубки в машинное отделение",
+      "en": "A device for transmitting orders from the wheelhouse to the engine room"
+    }
+  },
+  {
+    "id": "speaking-tube",
+    "title": {
+      "ru": "Переговорная труба",
+      "en": "Speaking tube"
+    },
+    "definition": {
+      "ru": "Труба для голосовой связи между помещениями судна",
+      "en": "A tube that carries speech between spaces within a vessel"
+    }
+  },
+  {
+    "id": "logbook",
+    "title": {
+      "ru": "Судовой журнал",
+      "en": "Vessel’s logbook"
+    },
+    "definition": {
+      "ru": "Документ с записями о ходе рейса и событиях на борту",
+      "en": "A record of a voyage and events aboard the vessel"
+    }
+  },
+  {
+    "id": "radiogram",
+    "title": {
+      "ru": "Радиола",
+      "en": "Radiogram"
+    },
+    "definition": {
+      "ru": "Радиоприёмник и проигрыватель пластинок в одном устройстве",
+      "en": "A device combining a radio receiver and a record player"
+    }
+  }
+]

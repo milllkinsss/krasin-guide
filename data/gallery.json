@@ -1,0 +1,339 @@
+{
+  "h01": [
+    {
+      "id": "h01-neupokoyev",
+      "image": "assets/images/history/h01-neupokoyev.webp",
+      "full": "assets/images/history/h01-neupokoyev.webp",
+      "caption": {
+        "ru": "Константин Неупокоев",
+        "en": "Konstantin Neupokoyev"
+      },
+      "alt": {
+        "ru": "Константин Неупокоев",
+        "en": "Konstantin Neupokoyev"
+      }
+    }
+  ],
+  "h02": [
+    {
+      "id": "h02-monte-cervantes",
+      "image": "assets/images/history/h02-monte-cervantes.webp",
+      "full": "assets/images/history/h02-monte-cervantes.webp",
+      "caption": {
+        "ru": "«Красин» рядом с «Монте-Сервантесом»",
+        "en": "Krasin alongside Monte Cervantes"
+      },
+      "alt": {
+        "ru": "«Красин» рядом с «Монте-Сервантесом»",
+        "en": "Krasin alongside Monte Cervantes"
+      }
+    }
+  ],
+  "h03": [
+    {
+      "id": "h03-markov",
+      "image": "assets/images/history/h03-markov.webp",
+      "full": "assets/images/history/h03-markov.webp",
+      "caption": {
+        "ru": "Капитан Михаил Марков",
+        "en": "Captain Mikhail Markov"
+      },
+      "alt": {
+        "ru": "Капитан Михаил Марков",
+        "en": "Captain Mikhail Markov"
+      }
+    }
+  ],
+  "h04": [
+    {
+      "id": "h04-expedition-1928",
+      "image": "assets/images/history/h04-expedition-1928.webp",
+      "full": "assets/images/history/h04-expedition-1928-full.webp",
+      "caption": {
+        "ru": "Участники экспедиции 1928 года",
+        "en": "Members of the 1928 expedition"
+      },
+      "alt": {
+        "ru": "Участники экспедиции 1928 года",
+        "en": "Members of the 1928 expedition"
+      }
+    },
+    {
+      "id": "h04-rescued-group",
+      "image": "assets/images/history/h04-rescued-group.webp",
+      "full": "assets/images/history/h04-rescued-group-full.webp",
+      "caption": {
+        "ru": "Групповой снимок участников спасательной операции",
+        "en": "Group photograph from the rescue operation"
+      },
+      "alt": {
+        "ru": "Групповой снимок участников спасательной операции",
+        "en": "Group photograph from the rescue operation"
+      }
+    }
+  ],
+  "r02": [
+    {
+      "id": "r02-exhibition",
+      "image": "assets/images/rooms/r02-exhibition.webp",
+      "full": "assets/images/rooms/r02-exhibition-full.webp",
+      "caption": {
+        "ru": "Экспозиция «Страницы истории»",
+        "en": "Pages of History exhibition"
+      },
+      "alt": {
+        "ru": "Экспозиция «Страницы истории»",
+        "en": "Pages of History exhibition"
+      }
+    },
+    {
+      "id": "r02-krasin-1928",
+      "image": "assets/images/history/r02-krasin-1928.webp",
+      "full": "assets/images/history/r02-krasin-1928-full.webp",
+      "caption": {
+        "ru": "«Красин» в море, 1928 год",
+        "en": "Krasin at sea, 1928"
+      },
+      "alt": {
+        "ru": "«Красин» в море, 1928 год",
+        "en": "Krasin at sea, 1928"
+      }
+    },
+    {
+      "id": "r02-krasin-1942",
+      "image": "assets/images/history/r02-krasin-1942.webp",
+      "full": "assets/images/history/r02-krasin-1942-full.webp",
+      "caption": {
+        "ru": "«Красин» во льдах, 1942 год",
+        "en": "Krasin in the ice, 1942"
+      },
+      "alt": {
+        "ru": "«Красин» во льдах, 1942 год",
+        "en": "Krasin in the ice, 1942"
+      }
+    },
+    {
+      "id": "r02-svyatogor-with-tug",
+      "image": "assets/images/history/r02-svyatogor-with-tug.webp",
+      "full": "assets/images/history/r02-svyatogor-with-tug-full.webp",
+      "caption": {
+        "ru": "Ледокол «Святогор» рядом с буксиром",
+        "en": "Icebreaker Svyatogor alongside a tug"
+      },
+      "alt": {
+        "ru": "Ледокол «Святогор» рядом с буксиром",
+        "en": "Icebreaker Svyatogor alongside a tug"
+      }
+    },
+    {
+      "id": "r02-svyatogor",
+      "image": "assets/images/history/r02-svyatogor.webp",
+      "full": "assets/images/history/r02-svyatogor-full.webp",
+      "caption": {
+        "ru": "Ледокол «Святогор»",
+        "en": "Icebreaker Svyatogor"
+      },
+      "alt": {
+        "ru": "Ледокол «Святогор»",
+        "en": "Icebreaker Svyatogor"
+      }
+    }
+  ],
+  "r03": [
+    {
+      "id": "r03-boyarsky",
+      "image": "assets/images/rooms/r03-boyarsky.webp",
+      "full": "assets/images/rooms/r03-boyarsky-full.webp",
+      "caption": {
+        "ru": "Витрина мемориальной каюты Павла Боярского",
+        "en": "Display case in Pavel Boyarsky’s memorial cabin"
+      },
+      "alt": {
+        "ru": "Витрина мемориальной каюты Павла Боярского",
+        "en": "Display case in Pavel Boyarsky’s memorial cabin"
+      }
+    },
+    {
+      "id": "r03-bunks",
+      "image": "assets/images/rooms/r03-bunks.webp",
+      "full": "assets/images/rooms/r03-bunks-full.webp",
+      "caption": {
+        "ru": "Спальные места в каюте экипажа",
+        "en": "Bunks in a crew cabin"
+      },
+      "alt": {
+        "ru": "Спальные места в каюте экипажа",
+        "en": "Bunks in a crew cabin"
+      }
+    },
+    {
+      "id": "r03-konetsky",
+      "image": "assets/images/rooms/r03-konetsky.webp",
+      "full": "assets/images/rooms/r03-konetsky-full.webp",
+      "caption": {
+        "ru": "Экспозиция мемориальной каюты Виктора Конецкого",
+        "en": "Exhibition in Viktor Konetsky’s memorial cabin"
+      },
+      "alt": {
+        "ru": "Экспозиция мемориальной каюты Виктора Конецкого",
+        "en": "Exhibition in Viktor Konetsky’s memorial cabin"
+      }
+    }
+  ],
+  "r04": [
+    {
+      "id": "r04-wardroom",
+      "image": "assets/images/rooms/r04-wardroom.webp",
+      "full": "assets/images/rooms/r04-wardroom-full.webp",
+      "caption": {
+        "ru": "Кают-компания",
+        "en": "Wardroom"
+      },
+      "alt": {
+        "ru": "Кают-компания",
+        "en": "Wardroom"
+      }
+    },
+    {
+      "id": "r04-wardroom-chairs",
+      "image": "assets/images/rooms/r04-wardroom-chairs.webp",
+      "full": "assets/images/rooms/r04-wardroom-chairs-full.webp",
+      "caption": {
+        "ru": "Стол и кресла кают-компании",
+        "en": "Table and chairs in the wardroom"
+      },
+      "alt": {
+        "ru": "Стол и кресла кают-компании",
+        "en": "Table and chairs in the wardroom"
+      }
+    },
+    {
+      "id": "r04-wardroom-wide",
+      "image": "assets/images/rooms/r04-wardroom-wide.webp",
+      "full": "assets/images/rooms/r04-wardroom-wide-full.webp",
+      "caption": {
+        "ru": "Модель ледокола в кают-компании",
+        "en": "Icebreaker model in the wardroom"
+      },
+      "alt": {
+        "ru": "Модель ледокола в кают-компании",
+        "en": "Icebreaker model in the wardroom"
+      }
+    }
+  ],
+  "r05": [
+    {
+      "id": "r05-captain-desk",
+      "image": "assets/images/rooms/r05-captain-desk.webp",
+      "full": "assets/images/rooms/r05-captain-desk-full.webp",
+      "caption": {
+        "ru": "Рабочий стол в каюте капитана",
+        "en": "Desk in the captain’s cabin"
+      },
+      "alt": {
+        "ru": "Рабочий стол в каюте капитана",
+        "en": "Desk in the captain’s cabin"
+      }
+    },
+    {
+      "id": "r05-captain-salon",
+      "image": "assets/images/rooms/r05-captain-salon.webp",
+      "full": "assets/images/rooms/r05-captain-salon-full.webp",
+      "caption": {
+        "ru": "Салон капитана",
+        "en": "Captain’s sitting room"
+      },
+      "alt": {
+        "ru": "Салон капитана",
+        "en": "Captain’s sitting room"
+      }
+    }
+  ],
+  "r06": [
+    {
+      "id": "r06-expedition-salon",
+      "image": "assets/images/rooms/r06-expedition-salon.webp",
+      "full": "assets/images/rooms/r06-expedition-salon-full.webp",
+      "caption": {
+        "ru": "Каюта начальника экспедиции",
+        "en": "Expedition leader’s cabin"
+      },
+      "alt": {
+        "ru": "Каюта начальника экспедиции",
+        "en": "Expedition leader’s cabin"
+      }
+    },
+    {
+      "id": "r06-expedition-detail",
+      "image": "assets/images/rooms/r06-expedition-detail.webp",
+      "full": "assets/images/rooms/r06-expedition-detail-full.webp",
+      "caption": {
+        "ru": "Бинокль и документы в витрине",
+        "en": "Binoculars and documents in a display case"
+      },
+      "alt": {
+        "ru": "Бинокль и документы в витрине",
+        "en": "Binoculars and documents in a display case"
+      }
+    }
+  ],
+  "r07": [
+    {
+      "id": "r07-chart-desk",
+      "image": "assets/images/rooms/r07-chart-desk.webp",
+      "full": "assets/images/rooms/r07-chart-desk-full.webp",
+      "caption": {
+        "ru": "Картографический стол в штурманской рубке",
+        "en": "Chart table in the chart room"
+      },
+      "alt": {
+        "ru": "Картографический стол в штурманской рубке",
+        "en": "Chart table in the chart room"
+      },
+      "tab": "chartroom"
+    },
+    {
+      "id": "r07-chartroom-exhibits",
+      "image": "assets/images/rooms/r07-chartroom-exhibits.webp",
+      "full": "assets/images/rooms/r07-chartroom-exhibits-full.webp",
+      "caption": {
+        "ru": "Карты и навигационные приборы",
+        "en": "Charts and navigation instruments"
+      },
+      "alt": {
+        "ru": "Карты и навигационные приборы",
+        "en": "Charts and navigation instruments"
+      },
+      "tab": "chartroom"
+    },
+    {
+      "id": "r07-wheelhouse",
+      "image": "assets/images/rooms/r07-wheelhouse.webp",
+      "full": "assets/images/rooms/r07-wheelhouse-full.webp",
+      "caption": {
+        "ru": "Рулевая рубка",
+        "en": "Wheelhouse"
+      },
+      "alt": {
+        "ru": "Рулевая рубка",
+        "en": "Wheelhouse"
+      },
+      "tab": "wheelhouse"
+    }
+  ],
+  "x01": [
+    {
+      "id": "x01-engine",
+      "image": "assets/images/rooms/x01-engine.webp",
+      "full": "assets/images/rooms/x01-engine-full.webp",
+      "caption": {
+        "ru": "Машинное отделение",
+        "en": "Engine room"
+      },
+      "alt": {
+        "ru": "Машинное отделение",
+        "en": "Engine room"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "id":"use", "open":true, "ordered":true,
+      "title":{"ru":"Как пользоваться проводником","en":"How to use this guide"},
+      "body":{
+        "ru":["Выберите помещение на карте или в списке.","Прочитайте короткое объяснение и найдите указанную деталь на судне.","Отметьте помещение, если уже осмотрели его. Порядок можно менять."],
+        "en":["Choose a room on the map or in the list.","Read the short introduction and look for the detail on board.","Mark the room when you have explored it. You can change the order."]
+      }
+    },
+    {
+      "id":"vessel", "open":true,
+      "title":{"ru":"На историческом судне","en":"On a historic vessel"},
+      "body":{
+        "ru":["Смотрите под ноги: на судне высокие пороги. На трапах держитесь за поручни и убирайте телефон. Не трогайте музейные предметы и судовое оборудование. Фотографируйте без вспышки. Ограждения и указания сотрудников важнее подсказок гида."],
+        "en":["Watch your step: there are high thresholds. Hold the handrails on stairs and put your phone away. Do not touch museum objects or ship’s equipment. Take photos without flash. Barriers and staff instructions take priority over this guide."]
+      }
+    },
+    {
+      "id":"location",
+      "title":{"ru":"Где я нахожусь","en":"Your location"},
+      "body":{
+        "ru":["Вы указываете помещение сами. Проводник не отслеживает ваше перемещение. Выбор места и отметка осмотренного — разные действия."],
+        "en":["You select your room manually. The guide does not track your movements. Selecting a room and marking it as visited are separate actions."]
+      }
+    },
+    {
+      "id":"connection",
+      "title":{"ru":"Если нет связи","en":"Without a connection"},
+      "body":{
+        "ru":["Заранее сохраните гид и дождитесь сообщения «Гид сохранён». Если он не был сохранён, для загрузки понадобится интернет."],
+        "en":["Save the guide in advance and wait for ‘Guide saved’. If it has not been saved, you will need the internet to load it."]
+      }
+    },
+    {
+      "id":"closed",
+      "title":{"ru":"Если помещение закрыто","en":"If a room is closed"},
+      "body":{
+        "ru":["Не проходите за ограждение. Карточку можно прочитать, а посещение оставить неотмеченным. Если нужно, обратитесь к ближайшему сотруднику музея."],
+        "en":["Do not cross a barrier. You can read its card and leave it unmarked. Ask the nearest museum staff member if you need help."]
+      }
+    },
+    {
+      "id":"audio",
+      "title":{"ru":"Как прослушать текст","en":"How to listen to the text"},
+      "body":{
+        "ru":["Нажмите «Прослушать текст» в карточке помещения или истории. Можно поставить чтение на паузу, продолжить или остановить его. Доступность озвучивания зависит от локальных голосов на устройстве. Если голос доступен, попробуйте его заранее перед осмотром без интернета."],
+        "en":["Select ‘Listen to the text’ on a room card or story. You can pause, resume or stop playback. Audio availability depends on your device’s local voices. If a voice is available, try it before exploring offline."]
+      }
+    }
+  ],
+  "about":{
+    "ru":["Ледокол «Красин» — филиал Музея Мирового океана.","Проводник помогает знакомиться с помещениями судна во время самостоятельного осмотра. Тексты подготовлены на основе материалов музея.","Место вы выбираете вручную. Отметки осмотра хранятся в браузере на этом устройстве."],
+    "en":["Krasin icebreaker — a branch of the Museum of the World Ocean.","This guide introduces the vessel’s rooms during a self-guided visit. Its texts are based on museum materials.","You select your location manually. Visit marks are stored in your browser on this device."]
+  }
+}

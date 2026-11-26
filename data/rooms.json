@@ -1,0 +1,541 @@
+[
+  {
+    "id": "r01",
+    "number": 1,
+    "title": {
+      "ru": "Выставочный зал у входа",
+      "en": "Entrance exhibition hall"
+    },
+    "shortTitle": {
+      "ru": "Зал у входа",
+      "en": "Entrance hall"
+    },
+    "group": "exhibitions",
+    "icon": "door-open",
+    "teaser": {
+      "ru": "Начните знакомство с настоящим ледоколом",
+      "en": "Start exploring a real icebreaker"
+    },
+    "termIds": [
+      "coaming",
+      "stairs"
+    ],
+    "storyIds": [],
+    "assetIds": [],
+    "intro": {
+      "ru": "Вы на борту «Красина» — ледокола, построенного в 1917 году. Его главной работой было прокладывать путь другим судам во льдах. Здесь можно увидеть не только исторические материалы, но и жилые и рабочие помещения. Начните с любого места: проводник поможет связать устройство судна с жизнью людей, которые на нём служили.",
+      "en": "You are aboard Krasin, an icebreaker built in 1917. Its main task was to open a path through the ice for other vessels. Here you can explore historical displays as well as living and working spaces. Start anywhere: this guide connects the vessel’s design with the lives of the people who served aboard it."
+    },
+    "observe": {
+      "ru": "Посмотрите на высокий порог в дверном проёме. На судне такой порог называется комингсом. Переступайте его внимательно.",
+      "en": "Look at the high threshold in a doorway. On a vessel, this raised edge is called a coaming. Step over it carefully."
+    },
+    "rule": {
+      "ru": "На переходах убирайте телефон. Держитесь за поручни на трапах и смотрите под ноги.",
+      "en": "Put your phone away while moving between rooms. Hold the handrails on stairs and watch your step."
+    },
+    "details": [
+      {
+        "id": "r01.details",
+        "title": {
+          "ru": "Главный экспонат — само судно",
+          "en": "The vessel is the main exhibit"
+        },
+        "text": {
+          "ru": "«Красин» — не просто залы, размещённые внутри корабля. Его помещения, оборудование и устройство тоже рассказывают историю. Скошенный нос помогал ледоколу наползать на лёд и ломать его своей тяжестью. За ледоколом по проложенному каналу шли другие суда. Во время осмотра обращайте внимание на то, как морская работа определяла повседневную жизнь: от мебели, закреплённой на палубе, до приборов и средств связи. Восемь карточек — короткое знакомство с этой системой. Останавливаться у каждого текста необязательно.",
+          "en": "Krasin is more than a set of exhibition rooms inside a vessel. Its spaces, equipment and design also tell its story. The sloping bow helped it ride up onto ice and break it under its own weight. Other vessels followed through the channel it opened. As you explore, notice how work at sea shaped everyday life, from furniture secured to the deck to navigation instruments and communication systems. These eight cards offer a short introduction. You do not have to stop and read every text."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r02",
+    "number": 2,
+    "title": {
+      "ru": "Страницы истории",
+      "en": "Pages of History"
+    },
+    "shortTitle": {
+      "ru": "Страницы истории",
+      "en": "Pages of History"
+    },
+    "group": "exhibitions",
+    "icon": "book-open",
+    "teaser": {
+      "ru": "От Святогора к Красину и спасательным рейсам",
+      "en": "From Svyatogor to Krasin and its rescue voyages"
+    },
+    "termIds": [
+      "superstructure"
+    ],
+    "storyIds": [
+      "h01",
+      "h02",
+      "h04"
+    ],
+    "assetIds": [],
+    "intro": {
+      "ru": "История «Красина» началась под другим именем — «Святогор». Ледокол построили в 1917 году, а в 1927 году назвали в честь дипломата Леонида Красина, участвовавшего в его возвращении из Великобритании. В 1928 году судно прославилось спасением участников экспедиции дирижабля «Италия». Позднее оно проводило суда во льдах и участвовало в полярных конвоях во время войны.",
+      "en": "Krasin began its life under another name: Svyatogor. Built in 1917, the icebreaker was renamed in 1927 after diplomat Leonid Krasin, who helped secure its return from Britain. In 1928, it became famous for rescuing members of the airship Italia expedition. It later escorted vessels through ice and took part in Arctic convoys during the war."
+    },
+    "observe": {
+      "ru": "На фотографиях и моделях обратите внимание на трубы и надстройку. Сравните облик ледокола на старых изображениях с тем, что вы видите сегодня.",
+      "en": "Look at the funnels and superstructure in the photographs and models. Compare the icebreaker’s earlier appearance with the vessel you see today."
+    },
+    "rule": {
+      "ru": "Рассматривайте материалы, не касаясь витрин и экспонатов. Фотографируйте без вспышки.",
+      "en": "View the displays without touching cases or objects. Take photos without flash."
+    },
+    "details": [
+      {
+        "id": "r02.details",
+        "title": {
+          "ru": "Один ледокол в разные годы",
+          "en": "One icebreaker through different years"
+        },
+        "eras": [
+          {
+            "id": "r02.era0",
+            "title": {
+              "ru": "1917 · Святогор",
+              "en": "1917 · Svyatogor"
+            },
+            "text": {
+              "ru": "Новое судно было предназначено для работы в тяжёлых льдах. Его возможности определялись прочным корпусом, мощными паровыми машинами и особой формой носа.",
+              "en": "The new vessel was designed for heavy ice. Its strong hull, powerful steam engines and specially shaped bow made this work possible."
+            }
+          },
+          {
+            "id": "r02.era1",
+            "title": {
+              "ru": "1928 · Спасательная экспедиция",
+              "en": "1928 · A rescue expedition"
+            },
+            "text": {
+              "ru": "После катастрофы дирижабля «Италия» на помощь людям в Арктике отправились суда и самолёты разных стран. «Красин» смог пробиться к оказавшимся во льдах участникам экспедиции. Ледоколом командовал Карл Эгги, а разведкой с воздуха занимались лётчики Бориса Чухновского.",
+              "en": "After the airship Italia crashed, vessels and aircraft from several countries searched for people stranded in the Arctic. Krasin broke through the ice to reach expedition members. Karl Eggi commanded the icebreaker, while Boris Chukhnovsky’s aircrew carried out aerial reconnaissance."
+            }
+          },
+          {
+            "id": "r02.era2",
+            "title": {
+              "ru": "1950-е · Большая модернизация",
+              "en": "1950s · Major modernisation"
+            },
+            "text": {
+              "ru": "Изменились надстройка, жилые помещения и оборудование. Котлы перевели с угля на жидкое топливо. Поэтому сегодняшний облик «Красина» отличается от его ранних фотографий.",
+              "en": "The superstructure, living spaces and equipment changed. The boilers were converted from coal to fuel oil. This is why Krasin looks different today from its early photographs."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r03",
+    "number": 3,
+    "title": {
+      "ru": "Мемориальные каюты экипажа",
+      "en": "Crew memorial cabins"
+    },
+    "shortTitle": {
+      "ru": "Каюты экипажа",
+      "en": "Crew cabins"
+    },
+    "group": "life",
+    "icon": "bed-single",
+    "teaser": {
+      "ru": "Как устроена жизнь вдали от берега",
+      "en": "Life far from shore"
+    },
+    "termIds": [
+      "cabin",
+      "watch"
+    ],
+    "storyIds": [],
+    "assetIds": [],
+    "intro": {
+      "ru": "Каюта — жилое помещение на судне. Здесь человек отдыхал между вахтами и хранил личные вещи. Мемориальные каюты помогают увидеть за историей ледокола людей: их работу, привычки и время вне службы. Рассматривайте обстановку вместе с музейными подписями. Они помогают понять, кому посвящено помещение и какие предметы рассказывают о его жизни на борту.",
+      "en": "A cabin is a living space aboard a vessel. Here a crew member rested between watches and kept personal belongings. The memorial cabins bring people into the icebreaker’s story: their work, habits and time off duty. Read the museum labels as you look around. They explain who a room commemorates and how its objects relate to life aboard."
+    },
+    "observe": {
+      "ru": "Выберите одну каюту и найдите глазами три вещи: место для сна, место для хранения вещей и личную деталь. Что делает это помещение жилым?",
+      "en": "Choose one cabin and look for three things: a place to sleep, storage for belongings and a personal detail. What makes this room feel like a home?"
+    },
+    "rule": {
+      "ru": "Смотрите с доступной посетителям стороны. Не открывайте шкафы и ящики и не переставляйте предметы.",
+      "en": "View the cabin from the visitor area. Do not open cupboards or drawers, or move any objects."
+    },
+    "details": [
+      {
+        "id": "r03.details",
+        "title": {
+          "ru": "Судно было и местом работы и домом",
+          "en": "A workplace and a home"
+        },
+        "text": {
+          "ru": "В этой карточке объединены мемориальные каюты экипажа. Рассматривайте обстановку вместе с именами и пояснениями на музейных подписях. Сам проводник не приписывает предметы конкретным людям без документального основания.",
+          "en": "This card groups the crew memorial cabins together. Read the names and explanations on the museum labels as you view them. The guide does not attribute objects to particular people without documentary evidence."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r04",
+    "number": 4,
+    "title": {
+      "ru": "Кают-компания",
+      "en": "Wardroom"
+    },
+    "shortTitle": {
+      "ru": "Кают-компания",
+      "en": "Wardroom"
+    },
+    "group": "life",
+    "icon": "utensils",
+    "teaser": {
+      "ru": "Как обедали и отдыхали, когда всё вокруг качалось",
+      "en": "Meals and rest while the vessel rolled"
+    },
+    "termIds": [
+      "wardroom",
+      "deck",
+      "radiogram"
+    ],
+    "storyIds": [],
+    "assetIds": [],
+    "intro": {
+      "ru": "В кают-компании командный состав обедал и проводил свободное время. На ледоколе даже обычная мебель устроена с учётом качки: столы и кресла закреплены на палубе, а кресла могут поворачиваться. На столах были предусмотрены перегородки, чтобы посуда не скатывалась. Здесь можно увидеть, как условия работы во льдах влияли на самые привычные вещи.",
+      "en": "The wardroom was where the officers ate and spent their free time. Even ordinary furniture was designed for a rolling vessel: tables and chairs were secured to the deck, while the chairs could swivel. Dividers could be fitted to the tables to stop dishes from sliding. Everyday details show how working in ice shaped life aboard the icebreaker."
+    },
+    "observe": {
+      "ru": "Посмотрите на крепления кресел к палубе. Представьте, что судно качнулось: что произошло бы с незакреплённой мебелью?",
+      "en": "Look at how the chairs are attached to the deck. Imagine the vessel rolling: what would happen to furniture that was not secured?"
+    },
+    "rule": {
+      "ru": "Не поворачивайте кресла и не садитесь за стол. Рассматривайте мебель и оборудование, не касаясь их.",
+      "en": "Do not turn the chairs or sit at the table. View the furniture and equipment without touching them."
+    },
+    "details": [
+      {
+        "id": "r04.details",
+        "title": {
+          "ru": "Отдых на качающемся судне",
+          "en": "Rest aboard a rolling vessel"
+        },
+        "text": {
+          "ru": "Кают-компания была общим пространством командного состава. Здесь не только ели: можно было разговаривать и слушать музыку. В музейном тексте упомянуты пианино и радиола — устройство, объединяющее радиоприёмник и проигрыватель пластинок. При этом уют не отменял морских условий. Мебель оставалась закреплённой, а у каждого места за столом можно было создать ячейку с помощью перегородок. Само устройство ледокола, помогавшее ему работать во льдах, делало жизнь на открытой воде чувствительной к качке. Поэтому бытовые детали здесь рассказывают о работе судна не меньше, чем большие механизмы.",
+          "en": "The wardroom was a shared space for the officers. They could talk and listen to music as well as eat. The museum’s tour text mentions a piano and a radiogram, which combined a radio receiver with a record player. Comfort still had to suit conditions at sea. Furniture stayed secured, while dividers could create a separate space for each person’s dishes. The icebreaker’s design, so useful in ice, also affected the way it rolled in open water. These everyday details therefore tell us as much about life aboard as the large machinery does."
+        }
+      }
+    ],
+    "question": {
+      "label": {
+        "ru": "Почему кресла закреплены?",
+        "en": "Why are the chairs secured?"
+      },
+      "answer": {
+        "ru": "Чтобы мебель не сдвигалась при качке. Поворотное кресло позволяло сесть за стол, оставаясь закреплённым на палубе.",
+        "en": "To stop the furniture from moving as the vessel rolls. A swivel chair let someone sit at the table while remaining attached to the deck."
+      }
+    }
+  },
+  {
+    "id": "r05",
+    "number": 5,
+    "title": {
+      "ru": "Каюта капитана",
+      "en": "Captain’s cabin"
+    },
+    "shortTitle": {
+      "ru": "Каюта капитана",
+      "en": "Captain’s cabin"
+    },
+    "group": "life",
+    "icon": "notebook-pen",
+    "teaser": {
+      "ru": "Работа и отдых рядом с ответственностью за судно",
+      "en": "Work and rest with responsibility for the vessel"
+    },
+    "termIds": [
+      "bridge",
+      "logbook",
+      "speaking-tube"
+    ],
+    "storyIds": [
+      "h01",
+      "h02",
+      "h03"
+    ],
+    "assetIds": [],
+    "intro": {
+      "ru": "Каюта капитана соединяла работу и отдых. Здесь проверяли документы, отдыхали между вызовами на мостик и оставались на связи с другими помещениями. Капитан отвечал не только за свой ледокол: за ним через льды следовали другие суда. Поэтому даже личное пространство было частью работы, требовавшей готовности быстро вернуться к управлению в сложной ситуации.",
+      "en": "The captain’s cabin combined work and rest. Here the captain checked documents, rested between calls to the bridge and stayed in touch with other spaces. Responsibility extended beyond the icebreaker: other vessels followed it through the ice. Even this private space supported a job that required the captain to return quickly to the bridge when conditions became difficult."
+    },
+    "observe": {
+      "ru": "Посмотрите на рабочий стол, затем на зону отдыха. Какие детали напоминают, что капитана могли вызвать на мостик в любой момент?",
+      "en": "Look at the desk and then the resting area. Which details suggest that the captain could be called to the bridge at any time?"
+    },
+    "rule": {
+      "ru": "Не открывайте дверцы, не трогайте телефон и другие предметы. Рассматривайте каюту из доступной посетителям зоны.",
+      "en": "Do not open doors or cupboards, or touch the telephone or other objects. View the cabin from the visitor area."
+    },
+    "details": [
+      {
+        "id": "r05.details.work",
+        "title": {
+          "ru": "Документы и готовность к вызову",
+          "en": "Documents and readiness for a call"
+        },
+        "text": {
+          "ru": "Судовой журнал фиксировал ход рейса: прибытие и выход из портов, погоду, скорость, курс и события на борту. Записи вели вахтенные помощники, а капитан контролировал работу судна. В личной части каюты были места для отдыха и сна, но связь сохранялась и здесь: музейная экскурсия обращает внимание на телефон и переговорную трубу. За дверцами, похожими на шкаф, находится ещё одна бытовая деталь — холодильник, установленный после модернизации. В нём хранили в том числе медикаменты, которым требовалась прохлада. Смотреть на эту деталь можно без самостоятельного открывания дверец.",
+          "en": "The vessel’s logbook recorded a voyage: arrival and departure, weather, speed, course and events aboard. Officers of the watch made entries, while the captain oversaw the vessel’s work. The private part of the cabin provided space for rest and sleep, but communication remained close at hand. The museum tour points out a telephone and a speaking tube. Another everyday feature is hidden behind cupboard-like doors: a refrigerator installed after modernisation. It also held medicines that needed to be kept cool. You do not need to open the doors yourself to learn about it."
+        }
+      },
+      {
+        "id": "r05.details.captain",
+        "title": {
+          "ru": "Один из капитанов",
+          "en": "One of Krasin’s captains"
+        },
+        "text": {
+          "ru": "В 1928 году «Красиным» командовал Карл Павлович Эгги. Под его командованием ледокол участвовал в спасении людей после катастрофы дирижабля «Италия». Эта история показывает, что работа капитана связывала управление судном, действия экипажа и помощь другим людям. Интерьер каюты не следует автоматически относить к этому рейсу: облик помещений менялся, в том числе при модернизации 1950-х годов.",
+          "en": "In 1928, Karl Pavlovich Eggi commanded Krasin during its rescue of people stranded after the airship Italia disaster. This story connects the captain’s work with handling the vessel, coordinating the crew and helping others. The present cabin should not be treated as the unchanged setting of that voyage: the interiors evolved, including during modernisation in the 1950s."
+        }
+      }
+    ],
+    "question": {
+      "label": {
+        "ru": "Что скрывается за дверцами?",
+        "en": "What is behind the doors?"
+      },
+      "answer": {
+        "ru": "Холодильник. По музейному тексту, в нём хранили и лекарства, которым требовалась прохлада. Открывать дверцы для ответа не нужно.",
+        "en": "A refrigerator. The museum’s tour text explains that it also held medicines that needed to be kept cool. You do not need to open the doors to find the answer."
+      }
+    }
+  },
+  {
+    "id": "r06",
+    "number": 6,
+    "title": {
+      "ru": "Каюта начальника экспедиции",
+      "en": "Expedition leader’s cabin"
+    },
+    "shortTitle": {
+      "ru": "Начальник экспедиции",
+      "en": "Expedition leader"
+    },
+    "group": "life",
+    "icon": "clipboard",
+    "teaser": {
+      "ru": "Кто отвечает за задачи экспедиции",
+      "en": "Who leads the expedition’s work"
+    },
+    "termIds": [
+      "cabin"
+    ],
+    "storyIds": [],
+    "assetIds": [],
+    "intro": {
+      "ru": "Капитан и начальник экспедиции решали разные задачи. Капитан отвечал за судно и безопасность плавания, а начальник экспедиции — за выполнение её программы. На ледоколе могли работать люди разных специальностей, и их действия нужно было связывать с возможностями судна. Название этой каюты напоминает, что за одним рейсом могли стоять несколько общих целей и множество отдельных работ.",
+      "en": "The captain and the expedition leader had different responsibilities. The captain was responsible for the vessel and safe navigation; the expedition leader was responsible for carrying out the expedition’s programme. Specialists working aboard an icebreaker had to coordinate their tasks with what the vessel could do. This cabin’s name recalls the shared aims and many individual jobs behind a single voyage."
+    },
+    "observe": {
+      "ru": "Найдите музейную подпись к каюте и сопоставьте её название с помещением перед вами. Не определяйте владельца по отдельным предметам.",
+      "en": "Find the museum label and match the room name to the cabin in front of you. Do not infer the occupant’s identity from individual objects."
+    },
+    "rule": {
+      "ru": "Не открывайте ящики и не берите предметы. Если проход ограничен, рассматривайте каюту с разрешённой стороны.",
+      "en": "Do not open drawers or pick up objects. If access is restricted, view the cabin from the permitted side."
+    },
+    "details": [
+      {
+        "id": "r06.details",
+        "title": {
+          "ru": "Два вида ответственности",
+          "en": "Two kinds of responsibility"
+        },
+        "text": {
+          "ru": "Название помещения обозначает роль руководителя экспедиции. Капитан отвечает за судно и безопасность плавания, руководитель экспедиции — за её программу.",
+          "en": "The room’s name identifies the expedition leader’s role. The captain is responsible for the vessel and safe navigation; the expedition leader is responsible for the expedition’s programme."
+        }
+      }
+    ],
+    "question": {
+      "label": {
+        "ru": "Чем различались роли?",
+        "en": "How did the roles differ?"
+      },
+      "answer": {
+        "ru": "Капитан — судно и безопасность плавания. Начальник экспедиции — её программа и организация работ.",
+        "en": "The captain: the vessel and safe navigation. The expedition leader: the programme and organisation of the expedition’s work."
+      }
+    }
+  },
+  {
+    "id": "r07",
+    "number": 7,
+    "title": {
+      "ru": "Штурманская и рулевая рубки",
+      "en": "Chart room and wheelhouse"
+    },
+    "shortTitle": {
+      "ru": "Штурманская и рулевая",
+      "en": "Chart room and wheelhouse"
+    },
+    "group": "navigation",
+    "icon": "compass",
+    "teaser": {
+      "ru": "Как находили путь и управляли судном",
+      "en": "Finding the way and steering the vessel"
+    },
+    "termIds": [
+      "course",
+      "knot",
+      "sextant",
+      "echo-sounder",
+      "telegraph",
+      "speaking-tube"
+    ],
+    "storyIds": [],
+    "assetIds": [],
+    "tabs": [
+      {
+        "id": "chartroom",
+        "title": {
+          "ru": "Штурманская рубка",
+          "en": "Chart room"
+        },
+        "intro": {
+          "ru": "В штурманской определяли положение судна и прокладывали его путь. Для этого использовали карты и приборы, которые помогали узнать направление, скорость и глубину. Здесь важно было соединить разные измерения в одну картину. Результаты передавали капитану и вахтенному помощнику: ледоколу нужно было безопасно двигаться среди льдов и вести за собой другие суда.",
+          "en": "In the chart room, navigators worked out the vessel’s position and planned its course. Charts and instruments helped them establish direction, speed and depth. Different measurements had to form one useful picture. The results informed the captain and officer of the watch as the icebreaker moved safely through ice and led other vessels behind it."
+        },
+        "observe": {
+          "ru": "Посмотрите на штурманский стол и карту. Найдите, где можно было разложить карту и работать с ней, а затем переведите взгляд на окружающие приборы.",
+          "en": "Look at the chart table and the chart. Find the space used to spread out and work on a chart, then look at the instruments around it."
+        },
+        "rule": {
+          "ru": "Не открывайте ящики стола и не нажимайте кнопки приборов. Карту и оборудование рассматривайте без прикосновений.",
+          "en": "Do not open the table drawers or press instrument buttons. View the chart and equipment without touching them."
+        },
+        "details": [
+          {
+            "id": "r07.chartroom.details",
+            "title": {
+              "ru": "Из нескольких измерений получается путь",
+              "en": "Measurements that help find the way"
+            },
+            "text": {
+              "ru": "Курс показывает направление движения, а скорость помогает определить, какое расстояние пройдено за время. Скорость на море измеряют в узлах: один узел — одна морская миля в час, то есть 1,852 километра в час. Секстант измеряет угол между небесным светилом и горизонтом; вместе со временем наблюдения и расчетами это помогает определить положение судна. Эхолот измеряет глубину по времени возвращения звукового сигнала от дна. Все эти сведения нужны для принятия решений, но ни один прибор сам по себе не заменяет работу штурмана.",
+              "en": "A course gives a direction of travel, while speed helps determine the distance covered over time. Speed at sea is measured in knots: one knot is one nautical mile per hour, or 1.852 kilometres per hour. A sextant measures the angle between a celestial body and the horizon; together with the observation time and calculations, this helps establish position. An echo sounder measures depth from the time a sound signal takes to return from the seabed. These measurements support decisions, but no single instrument replaces the navigator’s work."
+            }
+          }
+        ]
+      },
+      {
+        "id": "wheelhouse",
+        "title": {
+          "ru": "Рулевая рубка",
+          "en": "Wheelhouse"
+        },
+        "intro": {
+          "ru": "В рулевой рубке управляли движением ледокола и наблюдали за обстановкой впереди. Рулевой держал заданный курс, а капитан и вахтенный помощник принимали решения о движении. Здесь же находились средства связи с другими помещениями. Команду нужно было не только выбрать, но и передать тем, кто управлял машинами и обеспечивал работу судна.",
+          "en": "In the wheelhouse, the crew steered the icebreaker and watched the conditions ahead. The helmsman kept the vessel on the ordered course, while the captain and officer of the watch made decisions about its movement. Communication equipment connected this room with other spaces. A decision had to reach the people operating the engines and keeping the vessel working."
+        },
+        "observe": {
+          "ru": "Найдите штурвал, затем машинный телеграф и переговорные трубы. Как отсюда можно было связаться с людьми, находившимися далеко от рубки?",
+          "en": "Find the steering wheel, then the engine order telegraph and speaking tubes. How could people here communicate with colleagues far from the wheelhouse?"
+        },
+        "rule": {
+          "ru": "Не вращайте штурвал, не переводите рукоятки и не пользуйтесь переговорными трубами. Здесь мы рассматриваем оборудование.",
+          "en": "Do not turn the wheel, move levers or use the speaking tubes. Please view the equipment without operating it."
+        },
+        "details": [
+          {
+            "id": "r07.wheelhouse.details",
+            "title": {
+              "ru": "Штурвал не управляет всем сразу",
+              "en": "The wheel does not control everything"
+            },
+            "text": {
+              "ru": "Штурвал связан с управлением рулём. Машинный телеграф передавал команды в машинное отделение: это средство связи, а не непосредственный привод паровой машины. Переговорные трубы позволяли говорить с людьми в других помещениях, в том числе в машинном отделении и каюте капитана. В рулевой были и разные средства определения направления: электрический гирокомпас и магнитный компас. Такое сочетание напоминает, насколько управление судном зависело от согласованной работы людей, измерений и связи.",
+              "en": "The steering wheel is linked to the rudder. The engine order telegraph transmitted commands to the engine room: it was a communication device, not a direct drive for a steam engine. Speaking tubes allowed people to talk with colleagues in other spaces, including the engine room and the captain’s cabin. Different systems also provided direction information: an electrically powered gyrocompass and a magnetic compass. Together, they show how operating a vessel depended on people, measurements and communication working together."
+            }
+          }
+        ],
+        "question": {
+          "label": {
+            "ru": "Зачем машинный телеграф?",
+            "en": "What was the engine order telegraph for?"
+          },
+          "answer": {
+            "ru": "Чтобы передать команду в машинное отделение. Люди у машин принимали её и выполняли. Телеграф сам не приводит машину в движение.",
+            "en": "It sent an order to the engine room. The people at the engines received and carried it out. The telegraph did not drive the engine itself."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "r08",
+    "number": 8,
+    "title": {
+      "ru": "Радиорубка",
+      "en": "Radio room"
+    },
+    "shortTitle": {
+      "ru": "Радиорубка",
+      "en": "Radio room"
+    },
+    "group": "navigation",
+    "icon": "radio",
+    "teaser": {
+      "ru": "Как судно поддерживало связь с берегом",
+      "en": "Keeping in touch with the world ashore"
+    },
+    "termIds": [
+      "speaking-tube"
+    ],
+    "storyIds": [
+      "h03",
+      "h04"
+    ],
+    "assetIds": [],
+    "intro": {
+      "ru": "Радиорубка связывала судно с внешним миром: берегом и другими судами. Она решала другую задачу, чем переговорные трубы внутри ледокола. По радио можно было передавать и получать сообщения на расстоянии. В арктическом рейсе связь помогала координировать действия, обмениваться сведениями об обстановке и звать на помощь. За приборами здесь стояла ответственная работа людей.",
+      "en": "The radio room connected the vessel with the outside world: shore stations and other vessels. Its role differed from that of speaking tubes within the icebreaker. Radio could carry messages over long distances. During an Arctic voyage, communication helped coordinate work, share information about conditions and call for help. Behind the instruments was the responsible work of people."
+    },
+    "observe": {
+      "ru": "Рассмотрите рабочее место и панели оборудования. Представьте: нужный собеседник находится не за стеной, а далеко за пределами судна. Чем эта связь отличается от переговорной трубы?",
+      "en": "Look at the work area and equipment panels. Imagine that the person you need to reach is far beyond the vessel, rather than behind a wall. How does this differ from a speaking tube?"
+    },
+    "rule": {
+      "ru": "Не нажимайте кнопки и не поворачивайте ручки настройки. Аппаратура — часть музейного судна.",
+      "en": "Do not press buttons or turn tuning controls. The equipment is part of the museum vessel."
+    },
+    "details": [
+      {
+        "id": "r08.details",
+        "title": {
+          "ru": "Сообщение может начать спасательную операцию",
+          "en": "A message can begin a rescue"
+        },
+        "text": {
+          "ru": "После катастрофы дирижабля «Италия» в 1928 году у оказавшихся на льду людей сохранилась резервная радиостанция. Сообщения из лагеря удалось принять радиолюбителю Николаю Шмидту. Связь помогла сделать бедствие известным и передавать сведения для спасения. В поисках участвовали суда и самолёты разных стран, а «Красин» пробился к людям во льдах. Эта история объясняет значение радиосвязи. Она не означает, что вся аппаратура в сегодняшней радиорубке относится к тому рейсу: техника на судне менялась.",
+          "en": "After the airship Italia crashed in 1928, the people stranded on the ice still had a reserve radio station. Radio amateur Nikolai Schmidt managed to receive messages from their camp. Communication made the disaster known and helped pass on information for the rescue. Vessels and aircraft from several countries joined the search, and Krasin broke through the ice to reach survivors. This story explains the importance of radio. It does not mean that all the equipment in today’s radio room dates from that voyage: the vessel’s technology changed over time."
+        }
+      }
+    ],
+    "question": {
+      "label": {
+        "ru": "Связь внутри и снаружи",
+        "en": "Communication inside and outside"
+      },
+      "answer": {
+        "ru": "Переговорная труба соединяет помещения судна. Радиосвязь позволяет обмениваться сообщениями за его пределами.",
+        "en": "A speaking tube connects spaces within a vessel. Radio allows messages to be exchanged beyond it."
+      }
+    }
+  }
+]
