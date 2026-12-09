@@ -1,4 +1,5 @@
 /* Static offline packages are addressed by the generated build digest. */
+const release = '__BUILD_VERSION__';
 const base = new URL(self.registration.scope);
 const prefix = 'krasin:' + encodeURIComponent(base.pathname) + ':';
 const metadataCache = prefix + 'metadata';
@@ -8,7 +9,17 @@ let pending;
 const subscribers = new Set();
 
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
-self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+self.addEventListener('activate', event => event.waitUntil((async () => {
+  await self.clients.claim();
+  if (!await refreshSavedGuide().catch(() => false)) return;
+  for (const client of await self.clients.matchAll({ type:'window' })) {
+    const url = new URL(client.url);
+    if (!isGuidePage(url)) continue;
+    // Force a document navigation even when the current room is a fragment URL.
+    url.searchParams.set('_guideRelease', release);
+    void client.navigate(url.href).catch(() => {});
+  }
+})()));
 
 async function active() {
   const meta = await caches.open(metadataCache);
@@ -30,8 +41,8 @@ function isIndex(data) {
     && data.files.every(path => typeof path === 'string' && /^[\w./-]+$/.test(path) && !path.split('/').includes('..') && !path.startsWith('/'));
 }
 
-async function available() {
-  const response = await fetch(indexURL, { cache:'no-store', signal:AbortSignal.timeout(15000) });
+async function available(timeout = 15000) {
+  const response = await fetch(indexURL, { cache:'no-store', signal:AbortSignal.timeout(timeout) });
   if (!response.ok) throw new Error('Offline index unavailable');
   const pkg = await response.json();
   if (!isIndex(pkg)) throw new Error('Invalid offline index');
@@ -48,10 +59,10 @@ async function status() {
   };
 }
 
-async function save() {
+async function save(pkg) {
   const old = await active();
   const hasSaved = await complete(old);
-  const pkg = await available().catch(() => null);
+  pkg ??= await available().catch(() => null);
   if (!pkg) return { type:'result', kind:'error', hasSaved };
   if (hasSaved && old.version === pkg.version) return { type:'result', kind:'saved', hasSaved:true };
 
@@ -101,13 +112,31 @@ async function save() {
   }
 }
 
+function saveOnce(pkg) {
+  return pending ??= save(pkg).finally(() => { pending = null; });
+}
+
+function isGuidePage(url) {
+  return url.origin === base.origin &&
+    (url.pathname === base.pathname || url.pathname === new URL('index.html',base).pathname);
+}
+
+async function refreshSavedGuide() {
+  const saved = await active();
+  if (!saved || saved.version === release) return false;
+  const latest = await available(2500).catch(() => null);
+  if (latest?.version !== release) return false;
+  const result = await saveOnce(latest);
+  return result.reload === true;
+}
+
 self.addEventListener('message', event => {
   const port = event.ports[0];
   if (!port || !['status','save'].includes(event.data?.type)) return;
   if (event.data.type === 'save') subscribers.add(port);
   const operation = event.data.type === 'status'
     ? status()
-    : (pending ??= save().finally(() => { pending = null; }));
+    : saveOnce();
   event.waitUntil(operation.then(result => port.postMessage(result))
     .catch(() => port.postMessage({ type:'result', kind:'error' }))
     .finally(() => subscribers.delete(port)));
@@ -118,8 +147,9 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || !url.href.startsWith(base.href) || url.pathname === indexURL.pathname) return;
   event.respondWith((async () => {
+    const navigation = request.mode === 'navigate' && isGuidePage(url);
+    if (navigation) await refreshSavedGuide().catch(() => false);
     const saved = await active().catch(() => null);
-    const navigation = request.mode === 'navigate' && (url.pathname === base.pathname || url.pathname === new URL('index.html',base).pathname);
     const entry = navigation ? new URL('index.html',base) : url;
     const relative = entry.pathname.slice(base.pathname.length);
     if (saved?.files.includes(relative)) {
@@ -135,8 +165,6 @@ self.addEventListener('fetch', event => {
             headers.delete('Content-Length');
             return new Response(hit.body, { status:hit.status, headers });
           }
-          const range = request.headers.get('Range');
-          if (range && /\.(mp3|m4a|ogg|wav)$/.test(relative)) return byteRange(hit, range);
           return hit;
         }
       } catch { /* On an evicted cache, try the network. */ }
@@ -144,22 +172,3 @@ self.addEventListener('fetch', event => {
     return fetch(request);
   })());
 });
-
-async function byteRange(response, range) {
-  const bytes = await response.arrayBuffer();
-  const match = /^bytes=(\d*)-(\d*)$/.exec(range);
-  const length = bytes.byteLength;
-  const start = match?.[1] ? Number(match[1]) : Math.max(0, length - Number(match?.[2]));
-  const end = match?.[2] && match[1] ? Math.min(length - 1,Number(match[2])) : length - 1;
-  if (!match || (!match[1] && !match[2]) || start > end || start >= length) {
-    return new Response(null, { status:416, headers:{ 'Content-Range':`bytes */${length}` } });
-  }
-  return new Response(bytes.slice(start, end + 1), {
-    status:206, headers:{
-      'Content-Type': response.headers.get('Content-Type') || 'audio/mpeg',
-      'Accept-Ranges':'bytes',
-      'Content-Range':`bytes ${start}-${end}/${length}`,
-      'Content-Length':String(end - start + 1),
-    },
-  });
-}
